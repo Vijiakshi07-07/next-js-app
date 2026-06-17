@@ -29,9 +29,7 @@ jobs:
 
     - name: "Build Command"
       run: npm run build
-unit test:
-  build:
-
+  unit test:
     runs-on: ubuntu-latest
 
     strategy:
